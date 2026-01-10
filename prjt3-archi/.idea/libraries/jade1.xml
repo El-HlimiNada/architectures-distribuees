@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="jade1">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../JADE-all-4.6.0/jade" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

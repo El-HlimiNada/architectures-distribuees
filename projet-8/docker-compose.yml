@@ -1,0 +1,20 @@
+version: "3.9"
+
+services:
+  resource-agent-1:
+    image: projet8-api
+    container_name: resource-agent-1
+    ports:
+      - "8081:8080"
+
+  resource-agent-2:
+    image: projet8-api
+    container_name: resource-agent-2
+    ports:
+      - "8082:8080"
+
+  resource-agent-3:
+    image: projet8-api
+    container_name: resource-agent-3
+    ports:
+      - "8083:8080"
